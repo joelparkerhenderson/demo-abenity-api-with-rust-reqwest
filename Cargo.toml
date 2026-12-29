@@ -3,6 +3,7 @@ name = "demo_abenity_perks_api_with_rust_reqwest"
 version = "1.0.0"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 edition = "2018"
+rust-version = "1.99"
 
 [dependencies]
 
